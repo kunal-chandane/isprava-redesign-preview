@@ -374,7 +374,7 @@ a:hover>.rd svg,.rd:hover svg,.pr:hover .rd svg{transform:translateX(5px)}
    ========================================================================== */
 .foot{position:relative;background:var(--black);color:var(--cream);height:820px;overflow:hidden}
 .foot__cols{position:absolute;top:100px;left:max(64px,calc((100vw - 1440px)/2 + 64px));display:grid;grid-template-columns:repeat(6,180px);column-gap:44px}
-.fcol h4{font:500 12px/16px var(--sans);letter-spacing:.22em;color:var(--gold2);padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.2)}
+.fcol h4{font:500 12px/16px var(--sans);letter-spacing:.22em;color:var(--gold2);padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.2);box-sizing:border-box;height:29px;display:flex;flex-direction:column;justify-content:flex-end}
 .fcol ul{margin-top:23px}
 .fcol li{height:18px;margin-bottom:16px}
 .fcol a{display:inline-block;font:300 14px/18px var(--sans);color:rgba(241,237,231,.78);transition:color .4s var(--ease),transform .5s var(--ease)}
